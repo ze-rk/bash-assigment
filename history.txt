@@ -1,4 +1,30 @@
-
+  274  touch new-feature3.txt
+  275  code.
+  276  code .
+  277  git add .
+  278  git status
+  279  git commit -m "created new-feature3"
+  280  git push origin feature3
+  281  cd../../
+  282  cd ../../
+  283  ls
+  284  echo "hello world
+"
+  285  echo "hello world"
+  286  pwd
+  287  echo "pwd"
+  288  echo "'pwd'"
+  289  mkdir assigments
+  290  ls
+  291  cd assigments
+  292  mkdir bash-assigment
+  293  cd bash-assigment
+  294  touch README.md
+  295  touch meaning-of-life.txt
+  296  ls
+  297  mv meaning-of-life.txt histroy.txt
+  298  ls
+  299  code .
   300  git init
   301  git status
   302  git add .
@@ -94,3 +120,81 @@
   391  [200~# Write 200 most recent bash commands to history.txt
   392  # Write 200 most recent bash commands to history.txt
   393  history | tail -n 200 >> history.txt
+  394  git clone https://github.com/Codify-Berkeley-Education/Assignment-Starter-Git.git
+  395  git status
+  396  git push origin main
+  397  git statust
+  398  git status
+  399  git add .
+  400  git rm --cached Assignment-Starter-Git
+  401  git status
+  402  git rm --cached Assignment-Starter-Git
+  403  -f
+  404  git rm -f --cached Assignment-Starter-Git
+  405  git -f rm --cached Assignment-Starter-Git
+  406  git restore --stage .
+  407  git status
+  408  ls
+  409  git rm assignment-Starter-Git
+  410  git rm Assignment-Starter-Git
+  411  ls
+  412  git rm -rf Assignment-Starter-Git
+  413  cd Assignment-Starter-Git
+  414  ls
+  415  git rm -rf Assignment-Starter-Git
+  416  git cd ../
+  417  cd ../
+  418  rm -rf Assignment-Starter-Git
+  419  ls
+  420  cd ..//
+  421  ls
+  422  git clone https://github.com/Codify-Berkeley-Education/Assignment-Starter-Git.git
+  423  ls
+  424  cd Assignment-Starter-Git
+  425  code .
+  426  cd ../
+  427  cd bash-assigment
+  428  git status
+  429  git add .
+  430  git status
+  431  git commit -m "add lines to histroy"
+  432  git push origin main
+  433  cd ../
+  434  cd Assignment-Starter-Git
+  435  code .
+  436  bun install
+  437  bun vitest
+  438  cd ../
+  439  cd bash-assigment
+  440  git status
+  441  git status
+  442  git add .
+  443  git commit -m "new"
+  444  git push origin main
+  445  cd ../
+  446  cd Assignment-Starter-Git
+  447  bun vitest
+  448  cd ../
+  449  cd bash-assigment
+  450  code .
+  451  # Write 200 most recent bash commands to history.txt
+  452  history | tail -n 200 >> history.txt
+  453  ls
+  454  rm history.txt
+  455  ls
+  456  # Write 200 most recent bash commands to history.txt
+  457  history | tail -n 200 >> history.txt
+  458  ls
+  459  rm history.txt
+  460  rm histoy.txt
+  461  rm histroy.txt history.txt
+  462  mv histroy.txt history.txt
+  463  ls
+  464  # Write 200 most recent bash commands to history.txt
+  465  history | tail -n 200 >> history.txt
+  466  ls
+  467  # Write 200 most recent bash commands to history.txt
+  468  history | tail -n 200 >> history.txt
+  469  ls
+  470  # Write 200 most recent bash commands to history.txt
+  471  history | tail -n 200 >> history.txt
